@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Bokeh Plot</title>
+    <style>
+      html, body {
+        box-sizing: border-box;
+        display: flow-root;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+<script src="https://cdn.bokeh.org/bokeh/release/bokeh-3.9.0.min.js"></script>
+<script src="https://cdn.bokeh.org/bokeh/release/bokeh-widgets-3.9.0.min.js"></script>
+<script src="https://cdn.bokeh.org/bokeh/release/bokeh-tables-3.9.0.min.js"></script>
+<script>
+Bokeh.set_log_level("info");
+</script>
+  </head>
+  <body>
+    <div id="a16758de-c504-4dcf-8de1-303c820fc47d" data-root-id="p1132" style="display: contents;"></div>
+  
+    <script type="application/json" id="ae383b56-60c8-491a-a3f7-aa4e65909e82">
+      {"6acaa169-acfc-4300-99e6-27667386f363":{"version":"3.9.0","title":"Bokeh Application","config":{"type":"object","name":"DocumentConfig","id":"p1138","attributes":{"notifications":{"type":"object","name":"Notifications","id":"p1139"}}},"roots":[{"type":"object","name":"DataTable","id":"p1132","attributes":{"height":150,"source":{"type":"object","name":"ColumnDataSource","id":"p1102","attributes":{"selected":{"type":"object","name":"Selection","id":"p1103","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p1104"},"data":{"type":"map","entries":[["index",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/wXBAQEAAAABoPD/s4KgGA6pr44nEAAAAA=="},"shape":[4],"dtype":"int32","order":"little"}],["Equipo",{"type":"ndarray","array":["Argentina","Francia","Marruecos","Australia"],"shape":[4],"dtype":"object","order":"little"}],["PJ",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NiYGBgQsIAXz8MbxAAAAA="},"shape":[4],"dtype":"int32","order":"little"}],["PG",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NiYGBgZEAAAFkivvAQAAAA"},"shape":[4],"dtype":"int32","order":"little"}],["PE",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NggABGBgYwBgCuLK2YEAAAAA=="},"shape":[4],"dtype":"int32","order":"little"}],["PP",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NgYGBgRMIAwWAIAxAAAAA="},"shape":[4],"dtype":"int32","order":"little"}],["GF",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NlYGBgZmBgYGSAAAAtRNYtEAAAAA=="},"shape":[4],"dtype":"int32","order":"little"}],["GC",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NiYGBgYmBgYIbSAME/pqMQAAAA"},"shape":[4],"dtype":"int32","order":"little"}],["DG",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NmYGBgZGBg+Pf//38QBgBG1KZuEAAAAA=="},"shape":[4],"dtype":"int32","order":"little"}],["Pts",{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAA/2NjYGBgZmBgYIRiALqXorwQAAAA"},"shape":[4],"dtype":"int32","order":"little"}]]}}},"view":{"type":"object","name":"CDSView","id":"p1136","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p1137"}}},"columns":[{"type":"object","name":"TableColumn","id":"p1105","attributes":{"field":"Equipo","title":"Equipo","formatter":{"type":"object","name":"StringFormatter","id":"p1106"},"editor":{"type":"object","name":"StringEditor","id":"p1107"}}},{"type":"object","name":"TableColumn","id":"p1108","attributes":{"field":"PJ","title":"PJ","formatter":{"type":"object","name":"StringFormatter","id":"p1109"},"editor":{"type":"object","name":"StringEditor","id":"p1110"}}},{"type":"object","name":"TableColumn","id":"p1111","attributes":{"field":"PG","title":"PG","formatter":{"type":"object","name":"StringFormatter","id":"p1112"},"editor":{"type":"object","name":"StringEditor","id":"p1113"}}},{"type":"object","name":"TableColumn","id":"p1114","attributes":{"field":"PE","title":"PE","formatter":{"type":"object","name":"StringFormatter","id":"p1115"},"editor":{"type":"object","name":"StringEditor","id":"p1116"}}},{"type":"object","name":"TableColumn","id":"p1117","attributes":{"field":"PP","title":"PP","formatter":{"type":"object","name":"StringFormatter","id":"p1118"},"editor":{"type":"object","name":"StringEditor","id":"p1119"}}},{"type":"object","name":"TableColumn","id":"p1120","attributes":{"field":"GF","title":"GF","formatter":{"type":"object","name":"StringFormatter","id":"p1121"},"editor":{"type":"object","name":"StringEditor","id":"p1122"}}},{"type":"object","name":"TableColumn","id":"p1123","attributes":{"field":"GC","title":"GC","formatter":{"type":"object","name":"StringFormatter","id":"p1124"},"editor":{"type":"object","name":"StringEditor","id":"p1125"}}},{"type":"object","name":"TableColumn","id":"p1126","attributes":{"field":"DG","title":"DG","formatter":{"type":"object","name":"StringFormatter","id":"p1127"},"editor":{"type":"object","name":"StringEditor","id":"p1128"}}},{"type":"object","name":"TableColumn","id":"p1129","attributes":{"field":"Pts","title":"Pts","formatter":{"type":"object","name":"StringFormatter","id":"p1130"},"editor":{"type":"object","name":"StringEditor","id":"p1131"}}}]}}]}}
+    </script>
+    <script>
+      (function() {
+        const fn = function() {
+          Bokeh.safely(function() {
+            (function(root) {
+              function embed_document(root) {
+              const docs_json = document.getElementById('ae383b56-60c8-491a-a3f7-aa4e65909e82').textContent;
+              const render_items = [{"docid":"6acaa169-acfc-4300-99e6-27667386f363","roots":{"p1132":"a16758de-c504-4dcf-8de1-303c820fc47d"},"root_ids":["p1132"]}];
+              root.Bokeh.embed.embed_items(docs_json, render_items);
+              }
+              if (root.Bokeh !== undefined) {
+                embed_document(root);
+              } else {
+                let attempts = 0;
+                const timer = setInterval(function(root) {
+                  if (root.Bokeh !== undefined) {
+                    clearInterval(timer);
+                    embed_document(root);
+                  } else {
+                    attempts++;
+                    if (attempts > 100) {
+                      clearInterval(timer);
+                      console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                    }
+                  }
+                }, 10, root)
+              }
+            })(window);
+          });
+        };
+        if (document.readyState != "loading") fn();
+        else document.addEventListener("DOMContentLoaded", fn);
+      })();
+    </script>
+  </body>
+</html>
